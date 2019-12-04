@@ -1,0 +1,1 @@
+Okay I added a numerous amount of projects and plan, which is something I have been thinking about. Planning is fun and almost everyone can do it while actually executing the tasks is much harder so I probably will do from Linear Regression one. Seeyou. 
