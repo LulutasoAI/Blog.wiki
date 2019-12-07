@@ -20,6 +20,8 @@ Let's see what I can do.
 **8 Dec 2019**
 
 I found a way to connect my python code to HTML with Django thanks to technology. a problem here is that I have to learn it from scratch it might take 1 week or so to actually be able to complete this task; to implement what I coded to HTML or my WEbsite. ALso, I need to make a website from domain I already have had. There are a lot of ambiguousness and uncertainty in my plan but in theory it will work for sure. It feels like I am challenging rocket science so to speak but at least I can try. hopefully I will not die due to running out of money I am funding myself. Please give me a remote work. 
+
+Later that day, I have done designing my future site with my hand-drawing. I am so into designing something even though I am not good at it. Bro, Django is too hard at the moment for me btw what to do. 
 ***
 
 
