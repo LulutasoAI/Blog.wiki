@@ -23,7 +23,9 @@ I found a way to connect my python code to HTML with Django thanks to technology
 
 Later that day, I have done designing my future site with my hand-drawing. I am so into designing something even though I am not good at it. Bro, Django is too hard at the moment for me btw what to do. 
 ***
+# **9 Dec 2019**
 
+still not clear how to do this exactly but Searching things about Django and so on is actually starting to convince me that I can actually do what I intended to do. the next daily goal is to implement CSS to HTML in the project so that I can decorate them nice and cute. 
 
 ***
 
