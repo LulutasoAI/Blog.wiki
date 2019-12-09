@@ -28,7 +28,7 @@ Later that day, I have done designing my future site with my hand-drawing. I am 
 still not clear how to do this exactly but Searching things about Django and so on is actually starting to convince me that I can actually do what I intended to do. the next daily goal is to implement CSS to HTML in the project so that I can decorate them nice and cute. !
 (<a href="https://ibb.co/hRXhHv4"><img src="https://i.ibb.co/JRx02PG/Opera-2019-12-09-133811-127-0-0-1.png" alt="Opera-2019-12-09-133811-127-0-0-1" border="0"></a>)
 
-it starts working somehow
+it starts working somehow sorry for the misspelling 
 
 ***
 
