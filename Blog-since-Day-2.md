@@ -37,4 +37,5 @@ that is something I badly need. a good thing here is that as you can see, I foun
 ***
 # ## **11 Dec 2019**
 I made the django project from scratch hoping that I can understand the structure of it more deeply and it helps to some extent. 
+Nothing proceeded today, I just confirmed that I have to learn django.Template view, Django forms(charfield) and Django.db models. I am tired today. I will take some rest. 
 ***
