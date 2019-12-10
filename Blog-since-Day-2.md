@@ -31,7 +31,9 @@ still not clear how to do this exactly but Searching things about Django and so 
 it starts working somehow sorry for the misspelling 
 
 ***
-
+# **10 Dec 2019**
+So I have still been working continuously. The more I proceed, the more deep shit I am in. I need to learn how to connect HTML"submit" function and Django system(or my system) which leads to connecting input form on my site and the variable in my system. Which makes it possible for my system to convert the desired stock into analyzed chart so to speak. 
+that is something I badly need. a good thing here is that as you can see, I found the short-term purpose again! I am so happy by the way, that I found something I want to create and even while I am actually creating it, the process is not boring at all. 
 ***
 
 ***
