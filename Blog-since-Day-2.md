@@ -38,6 +38,6 @@ that is something I badly need. a good thing here is that as you can see, I foun
 # ## **11 Dec 2019**
 I made the django project from scratch hoping that I can understand the structure of it more deeply and it helps to some extent. 
 Nothing proceeded today, I just confirmed that I have to learn django.Template view, Django forms(charfield) and Django.db models. I am tired today. I will take some rest. 
-# learnt that html input to a python variable is probably possible. if so, next, I need to convert pyplot chart into a png and HTML form 
+---learnt that html input to a python variable is probably possible. if so, next, I need to convert pyplot chart into a png and HTML form 
 next purpose is fixed now :D let's go.
 ***
