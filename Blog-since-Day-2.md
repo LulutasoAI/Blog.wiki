@@ -36,11 +36,26 @@ So I have still been working continuously. The more I proceed, the more deep shi
 that is something I badly need. a good thing here is that as you can see, I found the short-term purpose again! I am so happy by the way, that I found something I want to create and even while I am actually creating it, the process is not boring at all. 
 ***
 # ## **11 Dec 2019**
-I made the django project from scratch hoping that I can understand the structure of it more deeply and it helps to some extent. 
+I again, made the same django project from scratch hoping that I can understand the structure of it more deeply and it helps to some extent. 
 Nothing proceeded today, I just confirmed that I have to learn django.Template view, Django forms(charfield) and Django.db models. I am tired today. I will take some rest. 
 ---learnt that html input to a python variable is probably possible. if so, next, I need to convert pyplot chart into a png and HTML form 
 next purpose is fixed now :D let's go.
 ***
 **## 13 Dec 2019**
+
 Well, I have been struggling with the same problems for entire 4 days and I finally asked Django forum about it. A person answered me that it is basic question and I should read Django tutorial or something. Thank you very much. It was very helpful because his post implied that my plan was actually feasible.
 I am going to read some tutorials tomorrow.  
+***
+
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
