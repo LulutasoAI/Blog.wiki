@@ -41,3 +41,6 @@ Nothing proceeded today, I just confirmed that I have to learn django.Template v
 ---learnt that html input to a python variable is probably possible. if so, next, I need to convert pyplot chart into a png and HTML form 
 next purpose is fixed now :D let's go.
 ***
+**## 13 Dec 2019**
+Well, I have been struggling with the same problems for entire 4 days and I finally asked Django forum about it. A person answered me that it is basic question and I should read Django tutorial or something. Thank you very much. It was very helpful because his post implied that my plan was actually feasible.
+I am going to read some tutorials tomorrow.  
