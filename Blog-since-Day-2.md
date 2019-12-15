@@ -46,7 +46,9 @@ next purpose is fixed now :D let's go.
 Well, I have been struggling with the same problems for entire 4 days and I finally asked Django forum about it. A person answered me that it is basic question and I should read Django tutorial or something. Thank you very much. It was very helpful because his post implied that my plan was actually feasible.
 I am going to read some tutorials tomorrow.  
 ***
-
+**## 14 Dec 2019**
+I complete the tutorial and actually implemented the connection between my model and the form and so on successfully, which is a huge step compareed with the stagnancy I had been experiencing. However, another problem occurred from my model herself, it is hard to solve like it is a last boss in this project, since the model works completely fine within Python and Jupyter notebook system while it does not work in django system. 
+it is either that something wrong with input -> variable process or something related with database thingy. this is actually hard and I am so stuck.  
 
 ***
 
