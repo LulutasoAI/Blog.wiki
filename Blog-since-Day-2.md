@@ -51,7 +51,9 @@ I complete the tutorial and actually implemented the connection between my model
 it is either that something wrong with input -> variable process or something related with database thingy. this is actually hard and I am so stuck.  
 
 ***
-
+18 Dec 2019 
+As you can see from this blog, I didn't update here at all since 14th this month. That is because I could not solve a problem and I have been struggling with it for more than 4 days straight. but now I just solved the problem and there is only one problem left. The problem I solved stemmed from lack of knowledge which leaded to having no idea what is going on inside the code and so on. it was solved by examining all related variables one by one.  That is made possible by being flexible after learning tutorials of Django. So I have to thank people who advised me that I should learn tutorials first. I tend to be cocky when I am a beginner of something. 
+The next and last problem is to show a picture from a file. This seems much easier. So Stay tuned. 
 ***
 
 ***
