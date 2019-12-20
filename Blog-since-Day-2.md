@@ -59,7 +59,10 @@ The next and last problem is to show a picture from a file. This seems much easi
 I have been money driven, well I have to find a way to fund myself anyway. I had to study for 10 hours day before yesterday for a job which makes money and took an examination which lasts 6 hours. So I basically lost 2 days which could be translated into the progress in my project. Python code is almost done. Connection between the python code and HTML is good enough. so I have to change the design of the site so that it is now for everyone. 
 NEXT milestone: 
  Make my code Global so that I can open the website without any problems. Open a website to see if it is actually feasible. HTML decoration. </a>
-
+Frontpage
+![](https://pbs.twimg.com/media/EMEJtySUwAA3L73?format=png&name=small)
+ResultScreen for example.
+![](https://pbs.twimg.com/media/EMEJtyRUcAIMKv-?format=png&name=small)
 
 ***
 
