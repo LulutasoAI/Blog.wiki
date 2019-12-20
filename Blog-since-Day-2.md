@@ -56,7 +56,7 @@ As you can see from this blog, I didn't update here at all since 14th this month
 The next and last problem is to show a picture from a file. This seems much easier. So Stay tuned. 
 ***
 **## 20 Dec 2019**
-I have been money driven, well I have to find a way to fund myself anyway. I had to study for a job which makes money for 10 hours a day and took an examination which lasts 6 hours. So I basically lost 2 days which could be translated into the progress in my project. Python code is almost done. Connection between the python code and HTML is good enough. so I have to change the design of the site so that it is now for everyone. 
+I have been money driven, well I have to find a way to fund myself anyway. I had to study for 10 hours day before yesterday for a job which makes money and took an examination which lasts 6 hours. So I basically lost 2 days which could be translated into the progress in my project. Python code is almost done. Connection between the python code and HTML is good enough. so I have to change the design of the site so that it is now for everyone. 
 NEXT milestone: 
  Make my code Global so that I can open the website without any problems. Open a website to see if it is actually feasible. HTML decoration. 
 
