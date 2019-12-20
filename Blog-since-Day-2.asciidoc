@@ -61,6 +61,8 @@ NEXT milestone:
  Make my code Global so that I can open the website without any problems. Open a website to see if it is actually feasible. HTML decoration. 
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Stock price analysis Beta. I don&#39;t know <a href="https://t.co/nL1tiJdUfD">pic.twitter.com/nL1tiJdUfD</a></p>&mdash; MMTerZwischenchan (@Meisterchanop) <a href="https://twitter.com/Meisterchanop/status/1207256860459331590?ref_src=twsrc%5Etfw">December 18, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+
 ***
 
 ***
