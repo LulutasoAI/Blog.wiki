@@ -65,7 +65,7 @@ ResultScreen for example.
 ![](https://pbs.twimg.com/media/EMEJtyRUcAIMKv-?format=png&name=small)
 
 ***
-25th dec 2019
+**## ### 25th dec 2019**
 This project temporally closed since I can not figure out relative/absolute path problems in django and on pythoanywhere
 I will go back after I manage to solve next project which involves AI and so on. thank you. 
 ***
