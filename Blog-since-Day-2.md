@@ -1,7 +1,7 @@
 <a> _**### it is the beginning of Day 2.  5 Dec 2019**_
 ***
 
-I will fund myself by trading on financial market and doing remote-job related with my Japanese-English fluency. 
+I will fund myself by trading on financial market and doing remote-job using my Japanese-English fluency. 
 I hope I can motivate myself for a long period of time since at the same time I have to take online courses on Solar energy and so on. 
 
 ***
@@ -12,23 +12,22 @@ _**### 7 Dec 2019**_
 
 
 I have been working for LinearRegression project for more than 20 hours straight? 
-I am not, so called, a high-IQ kind of person but I like try-and-error stuff.
-the progress is that I learned to know that on python, I can make a graph which describes Nikkei225 prices between around 2010 and the current date with Linear Regression on it so that we can know whether we are in bubble, in recession or in healthy economic circumstances.  
+I am not, so called, a high-IQ kind of person but I prefer try-and-error stuff.
+the progress is that I learned to know that on python, I can make a graph which describes Nikkei225 prices between around 2010 and the current date with Linear Regression on it so that we can know whether we are in a bubble, in a recession or in healthy economic circumstances.  
 Next milestone is to implement this function to a website so that everyone can try and see what a price chart of your desired target looks like with Linear regression analysis on it. 
 Let's see what I can do. 
 ***
 **8 Dec 2019**
 
-I found a way to connect my python code to HTML with Django thanks to technology. a problem here is that I have to learn it from scratch it might take 1 week or so to actually be able to complete this task; to implement what I coded to HTML or my WEbsite. ALso, I need to make a website from domain I already have had. There are a lot of ambiguousness and uncertainty in my plan but in theory it will work for sure. It feels like I am challenging rocket science so to speak but at least I can try. hopefully I will not die due to running out of money I am funding myself. Please give me a remote work. 
+I found a way to connect my python code to HTML with Django thanks to technology. a problem here is that I have to learn it from scratch it might take 1 week or so to actually be able to complete this task; to implement what I coded to HTML or my WEbsite. Also, I need to make a website with a domain I already have. There are a lot of ambiguousness and uncertainty in my plan but in theory it will work for sure. To me, it feels like I am challenging rocket science so to speak but at least I can try. hopefully I will not die due to running out of money I am funding myself. Please give me a remote work. 
 
-Later that day, I have done designing my future site with my hand-drawing. I am so into designing something even though I am not good at it. Bro, Django is too hard at the moment for me btw what to do. 
+Later that day, I have done designing my future site with my hand-drawing. I am so into designing something even though I am not good at it. Bro, Django is too hard at the moment for me btw what should I do. 
 ***
 # **9 Dec 2019**
 
-still not clear how to do this exactly but Searching things about Django and so on is actually starting to convince me that I can actually do what I intended to do. the next daily goal is to implement CSS to HTML in the project so that I can decorate them nice and cute. !
+It is still not clear how to do this exactly but Searching things about Django and so on is actually starting to convince me that I can actually do what I intended to do. The next daily goal is to implement CSS to HTML in the project so that I can decorate them nice and cute. !
 (<a href="https://ibb.co/hRXhHv4"><img src="https://i.ibb.co/JRx02PG/Opera-2019-12-09-133811-127-0-0-1.png" alt="Opera-2019-12-09-133811-127-0-0-1" border="0"></a>)
 
-it starts working somehow sorry for the misspelling 
 
 ***
 # **10 Dec 2019**
@@ -47,7 +46,7 @@ Well, I have been struggling with the same problems for entire 4 days and I fina
 I am going to read some tutorials tomorrow.  
 ***
 **## 14 Dec 2019**
-I complete the tutorial and actually implemented the connection between my model and the form and so on successfully, which is a huge step compareed with the stagnancy I had been experiencing. However, another problem occurred from my model herself, it is hard to solve like it is a last boss in this project, since the model works completely fine within Python and Jupyter notebook system while it does not work in django system. 
+I complete the tutorial and actually implemented the connection between my model and the form and so on successfully, which is a huge step compared with the stagnancy I had been experiencing. However, another problem occurred from my model herself, it is hard to solve like it is a last boss in this project, since the model works completely fine within Python and Jupyter notebook system while it does not work in django system. 
 it is either that something wrong with input -> variable process or something related with database thingy. this is actually hard and I am so stuck.  
 
 ***
